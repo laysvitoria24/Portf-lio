@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maison Sombria · Importados Monster High</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--pink:#E0127F;--mag:#A3185E;--rose:#F2B8D4;--black:#0B070B;--panel:#150E15;--line:rgba(216,216,224,.16);--white:#fff;--silver:#D8D8E0;--mute:#A99FAA;
+--f-orn:'Cinzel Decorative','Playfair Display',Georgia,serif;--f-tit:'Playfair Display',Georgia,serif;--f-txt:'Poppins','Segoe UI',Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:radial-gradient(ellipse 70% 40% at 80% 0,rgba(163,24,94,.28),transparent),var(--black);color:var(--silver);font:300 .96rem/1.7 var(--f-txt);overflow-x:hidden}
+h1,h2,h3,h4{margin:0;color:var(--white);font-family:var(--f-tit);font-weight:500;line-height:1.2}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:auto;padding:0 2rem}
+.top{background:var(--mag);color:#fff;font-size:.78rem;letter-spacing:.06em;text-align:center;padding:.45rem 1rem}
+header{position:sticky;top:0;z-index:30;background:rgba(11,7,11,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:2.5rem;padding:1rem 0}
+.brand{font-family:var(--f-orn);font-weight:700;font-size:1.35rem;letter-spacing:.14em;color:var(--white);line-height:1.1}
+.brand small{display:block;font:400 .6rem var(--f-txt);letter-spacing:.38em;color:var(--rose);margin-top:.2rem}
+nav{display:flex;gap:2rem;justify-content:center}
+nav a{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--silver);padding:.4rem 0;border-bottom:1px solid transparent;transition:.3s}
+nav a:hover{color:var(--white);border-color:var(--pink)}
+.tools{display:flex;align-items:center;gap:1rem}
+.search{width:200px;padding:.55rem 1rem;border-radius:2px;border:1px solid var(--line);background:var(--panel);color:var(--white);font:inherit;font-size:.82rem}
+.search:focus,.in:focus{outline:none;border-color:var(--pink)}
+.cartbtn{display:flex;align-items:center;gap:.5rem;background:none;border:1px solid var(--line);color:var(--white);padding:.5rem .9rem;cursor:pointer;font:inherit;font-size:.82rem;transition:.3s}
+.cartbtn:hover{border-color:var(--pink)}
+.cartbtn b{background:var(--pink);border-radius:50%;min-width:20px;height:20px;display:grid;place-items:center;font-size:.7rem}
+.hero{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;min-height:620px;padding:4rem 0}
+.eyebrow{font-size:.75rem;letter-spacing:.34em;text-transform:uppercase;color:var(--rose)}
+.hero h1{font-size:clamp(2.6rem,4.6vw,4.2rem);margin:1rem 0 1.3rem}
+.hero h1 em{color:var(--rose)}
+.hero p{max-width:500px;margin:0 0 2.2rem;color:var(--silver)}
+.btn{display:inline-block;border:1px solid var(--pink);background:var(--pink);color:#fff;font:500 .8rem var(--f-txt);letter-spacing:.16em;text-transform:uppercase;padding:.95rem 2.2rem;cursor:pointer;transition:.35s}
+.btn:hover{background:var(--mag);border-color:var(--mag);box-shadow:0 8px 24px rgba(163,24,94,.45);transform:translateY(-2px)}
+.btn.o{background:transparent;border-color:var(--silver);margin-left:.8rem}
+.btn.o:hover{background:rgba(255,255,255,.06);border-color:#fff}
+.frame{position:relative;aspect-ratio:1/1.05;border:1px solid var(--line);background:radial-gradient(circle at 50% 45%,rgba(224,18,127,.35),transparent 62%),linear-gradient(160deg,#1c101b,#0b070b);overflow:hidden}
+.frame::before{content:"";position:absolute;inset:14px;border:1px solid rgba(242,184,212,.3)}
+.frame svg{position:absolute;inset:0;width:100%;height:100%}
+.frame .sw path{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.frame .skull{animation:float 8s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+.perks{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
+.perk{padding:1.6rem 1.4rem;border-right:1px solid var(--line)}
+.perk:last-child{border:0}
+.perk h4{font:500 .8rem var(--f-txt);letter-spacing:.16em;text-transform:uppercase;margin-bottom:.3rem}
+.perk p{margin:0;font-size:.84rem;color:var(--mute)}
+.sec{padding:5rem 0 1rem}
+.head{text-align:center;margin-bottom:2.8rem}
+.head h2{font-size:2.4rem}
+.orn{display:flex;align-items:center;justify-content:center;gap:.9rem;margin-top:1rem}
+.orn::before,.orn::after{content:"";width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--silver))}
+.orn::after{transform:scaleX(-1)}
+.orn i{width:7px;height:7px;background:var(--pink);transform:rotate(45deg)}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.cat{position:relative;height:210px;padding:1.5rem;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line);background:linear-gradient(200deg,rgba(163,24,94,.35),var(--panel) 70%);cursor:pointer;transition:.4s;overflow:hidden}
+.cat:hover{border-color:var(--pink);transform:translateY(-4px)}
+.cat h3{font-size:1.3rem}
+.cat span{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+.cat svg{position:absolute;top:-10px;right:-10px;width:130px;opacity:.5}
+.chips{display:flex;gap:.6rem;justify-content:center;margin-bottom:2rem;flex-wrap:wrap}
+.chip{background:none;border:1px solid var(--line);color:var(--silver);font:inherit;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;padding:.5rem 1.2rem;cursor:pointer;transition:.3s}
+.chip:hover,.chip.on{border-color:var(--pink);color:#fff;background:rgba(224,18,127,.16)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem}
+.prod{background:var(--panel);border:1px solid var(--line);transition:.4s}
+.prod:hover{border-color:rgba(242,184,212,.5);box-shadow:0 18px 40px rgba(0,0,0,.5);transform:translateY(-5px)}
+.img{position:relative;aspect-ratio:1;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,rgba(224,18,127,.28),transparent 65%),#120b12;border-bottom:1px solid var(--line)}
+.img svg{width:46%;opacity:.9;transition:transform .5s}
+.prod:hover .img svg{transform:scale(1.08) rotate(-3deg)}
+.tag{position:absolute;top:.8rem;left:.8rem;background:var(--black);border:1px solid var(--pink);color:var(--rose);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;padding:.2rem .6rem}
+.info{padding:1.2rem 1.3rem 1.4rem}
+.info small{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.info h3{font-size:1.08rem;margin:.3rem 0 .7rem}
+.row{display:flex;justify-content:space-between;align-items:end;gap:.6rem}
+.price{font:500 1.15rem var(--f-tit);color:var(--white)}
+.price s{display:block;font:300 .72rem var(--f-txt);color:var(--mute)}
+.add{background:none;border:1px solid var(--silver);color:var(--white);font:inherit;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:.55rem .9rem;cursor:pointer;transition:.3s}
+.add:hover{background:var(--pink);border-color:var(--pink)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;margin-top:5rem;padding:4rem;border:1px solid var(--line);background:linear-gradient(120deg,rgba(163,24,94,.2),var(--panel))}
+.about h2{font-size:2.2rem;margin:.8rem 0 1.2rem}
+.about p{margin:0 0 1rem}
+.steps{display:grid;gap:1.2rem}
+.step{display:flex;gap:1.2rem;padding-bottom:1.2rem;border-bottom:1px solid var(--line)}
+.step:last-child{border:0}
+.step b{font:500 1.6rem var(--f-tit);color:var(--pink);min-width:2.2rem}
+.step h4{font:500 .86rem var(--f-txt);letter-spacing:.12em;text-transform:uppercase}
+.step p{font-size:.86rem;color:var(--mute);margin:.2rem 0 0}
+.news{margin:5rem auto 0;text-align:center;max-width:620px}
+.news form{display:flex;margin-top:1.6rem}
+.in{flex:1;padding:.95rem 1.2rem;background:var(--panel);border:1px solid var(--line);color:#fff;font:inherit;font-size:.88rem}
+.ok{margin-top:1rem;color:var(--rose);font-size:.86rem}
+footer{margin-top:6rem;border-top:1px solid var(--line);background:#080508}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:3rem;padding:4rem 0 3rem}
+footer h4{font:500 .78rem var(--f-txt);letter-spacing:.2em;text-transform:uppercase;margin-bottom:1.1rem}
+footer li{list-style:none;margin:.5rem 0;font-size:.86rem;color:var(--mute);transition:.3s;cursor:pointer}
+footer li:hover{color:var(--rose)}
+footer ul{padding:0;margin:0}
+footer p{color:var(--mute);font-size:.86rem;max-width:320px}
+.legal{border-top:1px solid var(--line);padding:1.4rem 0;font-size:.74rem;color:var(--mute);text-align:center;line-height:1.6}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:400px;max-width:100%;z-index:50;background:#0e080e;border-left:1px solid var(--pink);transform:translateX(100%);transition:transform .4s;display:flex;flex-direction:column;padding:1.6rem}
+.drawer.open{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+.dh button{background:none;border:0;color:var(--silver);font-size:1.6rem;cursor:pointer}
+.items{flex:1;overflow:auto;padding:1rem 0}
+.it{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.it button{background:none;border:0;color:var(--rose);cursor:pointer;font:inherit;font-size:.74rem;text-decoration:underline}
+.tot{display:flex;justify-content:space-between;font:500 1.2rem var(--f-tit);color:#fff;margin:1rem 0}
+.veil{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:40;opacity:0;pointer-events:none;transition:.4s}
+.veil.open{opacity:1;pointer-events:auto}
+.rev{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}
+.rev.in2{opacity:1;transform:none}
+@media(max-width:1000px){.grid,.cats,.perks{grid-template-columns:repeat(2,1fr)}.hero,.about{grid-template-columns:1fr}.fg{grid-template-columns:1fr 1fr}.bar{grid-template-columns:1fr auto}nav{display:none}.about{padding:2rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rev{opacity:1;transform:none}.frame .sw path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.24.7/babel.min.js"></script>
+<script type="text/babel">
+const {useState,useEffect,useRef}=React;
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+
+const Skull=({style})=>(<svg viewBox="0 0 200 200" style={style} aria-hidden="true">
+  <path d="M30 150L170 188M170 150L30 188" stroke="#F2B8D4" strokeWidth="10" strokeLinecap="round" opacity=".8"/>
+  <path d="M100 14C56 14 30 45 32 82c1 22 10 34 24 44v22h88v-22c14-10 23-22 24-44 2-37-24-68-68-68z" fill="#0B070B" stroke="#F2B8D4" strokeWidth="3"/>
+  <ellipse cx="73" cy="86" rx="18" ry="22" fill="#E0127F"/><ellipse cx="127" cy="86" rx="18" ry="22" fill="#E0127F"/>
+  <path d="M100 108l-8 18h16z" fill="#E0127F"/></svg>);
+const Swirls=()=>(<svg className="sw" viewBox="0 0 400 420" fill="none" stroke="#F2B8D4" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+  <path d="M30 330C100 400 200 350 160 280 130 225 75 260 100 295 118 318 145 298 132 280" opacity=".9"/>
+  <path d="M30 110C90 55 175 75 205 140 228 190 168 218 150 180 140 152 172 140 182 163" opacity=".9"/>
+  <path d="M375 320C310 400 235 375 252 310 265 265 315 272 302 308" opacity=".8"/>
+  <path d="M370 110C330 60 270 75 280 120 286 148 320 142 314 118" opacity=".8"/>
+  <path d="M40 230C130 210 230 270 360 215" stroke="#E0127F"/></svg>);
+const Gem=()=>(<svg viewBox="0 0 100 100" fill="none" stroke="#F2B8D4" strokeWidth="2" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="28"/><path d="M50 14v72M14 50h72"/><circle cx="50" cy="50" r="6" fill="#E0127F" stroke="none"/></svg>);
+
+function Reveal({children,delay=0}){
+  const r=useRef();const [on,set]=useState(false);
+  useEffect(()=>{const o=new IntersectionObserver(([e])=>{if(e.isIntersecting){set(true);o.disconnect()}},{threshold:.12});o.observe(r.current);return()=>o.disconnect()},[]);
+  return <div ref={r} className={'rev '+(on?'in2':'')} style={{transitionDelay:delay+'ms'}}>{children}</div>;
+}
+const Head=({t,e})=>(<div className="head"><div className="eyebrow">{e}</div><h2>{t}</h2><div className="orn"><i/></div></div>);
+
+const products=[
+ {id:1,n:'Boneca colecionável de edição limitada',c:'Bonecas',p:389.9,o:459.9,t:'Importado'},
+ {id:2,n:'Conjunto de acessórios de moda gótica',c:'Acessórios',p:129.9,t:'Novo'},
+ {id:3,n:'Mochila estilizada com detalhes em prata',c:'Papelaria',p:219.9,t:'Importado'},
+ {id:4,n:'Boneca de linha clássica, versão de exposição',c:'Bonecas',p:299.9,o:349.9},
+ {id:5,n:'Colar ornamental com pingente de caveira',c:'Acessórios',p:89.9,t:'Novo'},
+ {id:6,n:'Caderno capa dura com acabamento metalizado',c:'Papelaria',p:74.9},
+ {id:7,n:'Playset de ambientação com mobiliário',c:'Playsets',p:549.9,t:'Importado'},
+ {id:8,n:'Casa de bonecas de colecionador, escala 1:6',c:'Playsets',p:799.9,o:899.9}];
+
+function Card({p,add,i}){return(<Reveal delay={(i%4)*90}><article className="prod">
+  <div className="img">{p.t&&<span className="tag">{p.t}</span>}<Gem/></div>
+  <div className="info"><small>{p.c}</small><h3>{p.n}</h3>
+    <div className="row"><div className="price">{p.o&&<s>{brl(p.o)}</s>}{brl(p.p)}</div><button className="add" onClick={()=>add(p)}>Adicionar</button></div></div></article></Reveal>);}
+
+function App(){
+  const [cart,setCart]=useState([]);const [open,setOpen]=useState(false);
+  const [cat,setCat]=useState('Todos');const [q,setQ]=useState('');const [sent,setSent]=useState(false);
+  const add=p=>{setCart(c=>[...c,{...p,k:Math.random()}]);setOpen(true)};
+  const rm=k=>setCart(c=>c.filter(x=>x.k!==k));
+  const list=products.filter(p=>(cat==='Todos'||p.c===cat)&&p.n.toLowerCase().includes(q.toLowerCase()));
+  const total=cart.reduce((s,x)=>s+x.p,0);
+  const go=id=>document.getElementById(id).scrollIntoView();
+  const cats=['Todos','Bonecas','Acessórios','Papelaria','Playsets'];
+  return(<>
+  <div className="top">Frete grátis para todo o Brasil em compras acima de R$ 599 · Parcelamento em até 10x sem juros</div>
+  <header><div className="wrap bar">
+    <a className="brand" href="#inicio">MAISON SOMBRIA<small>IMPORTADOS</small></a>
+    <nav><a href="#colecoes">Coleções</a><a href="#loja">Loja</a><a href="#importacao">Importação</a><a href="#contato">Contato</a></nav>
+    <div className="tools"><input className="search" placeholder="Buscar produtos" value={q} onChange={e=>{setQ(e.target.value);go('loja')}} aria-label="Buscar produtos"/>
+      <button className="cartbtn" onClick={()=>setOpen(true)}>Sacola <b>{cart.length}</b></button></div>
+  </div></header>
+
+  <main id="inicio" className="wrap">
+    <section className="hero">
+      <div><div className="eyebrow">Colecionáveis importados e autênticos</div>
+        <h1>O universo <em>Monster High</em> em peças de colecionador</h1>
+        <p>Bonecas, acessórios e itens de linha internacional, selecionados com critério e entregues com segurança. Uma curadoria elegante para quem coleciona com paixão.</p>
+        <button className="btn" onClick={()=>go('loja')}>Ver a loja</button><button className="btn o" onClick={()=>go('importacao')}>Como importamos</button></div>
+      <div className="frame"><Swirls/><Skull style={{position:'absolute',left:'25%',top:'27%',width:'50%',height:'auto'}} /></div>
+    </section>
+  </main>
+  <div className="wrap"><div className="perks">
+    <div className="perk"><h4>Produtos importados</h4><p>Itens de linha internacional com procedência verificada.</p></div>
+    <div className="perk"><h4>Pagamento seguro</h4><p>Cartão, Pix e boleto com ambiente protegido.</p></div>
+    <div className="perk"><h4>Embalagem especial</h4><p>Proteção reforçada para peças de coleção.</p></div>
+    <div className="perk"><h4>Atendimento dedicado</h4><p>Suporte antes e depois da compra.</p></div></div></div>
+
+  <div className="wrap">
+    <section className="sec" id="colecoes"><Reveal><Head e="Explore" t="Nossas coleções"/></Reveal>
+      <div className="cats">{cats.slice(1).map((c,i)=><Reveal key={c} delay={i*90}><div className="cat" onClick={()=>{setCat(c);go('loja')}}><Gem/><span>Coleção</span><h3>{c}</h3></div></Reveal>)}</div></section>
+
+    <section className="sec" id="loja"><Reveal><Head e="Seleção da casa" t="Destaques da loja"/></Reveal>
+      <div className="chips">{cats.map(c=><button key={c} className={'chip '+(cat===c?'on':'')} onClick={()=>setCat(c)}>{c}</button>)}</div>
+      <div className="grid">{list.map((p,i)=><Card key={p.id} p={p} add={add} i={i}/>)}</div>
+      {!list.length&&<p style={{textAlign:'center'}}>Nenhum produto encontrado.</p>}</section>
+
+    <Reveal><section className="about" id="importacao"><div>
+      <div className="eyebrow">Sobre a Maison Sombria</div><h2>Importação com cuidado e transparência</h2>
+      <p>Trabalhamos com peças originais de fabricantes e distribuidores internacionais, informando prazos, taxas e condições de forma clara.</p>
+      <p>Cada pedido é conferido, embalado com atenção e acompanhado até a sua porta.</p></div>
+      <div className="steps">
+        <div className="step"><b>01</b><div><h4>Escolha</h4><p>Selecione os itens e finalize o pedido.</p></div></div>
+        <div className="step"><b>02</b><div><h4>Importação</h4><p>Acompanhamos o envio e o desembaraço.</p></div></div>
+        <div className="step"><b>03</b><div><h4>Entrega</h4><p>Receba com rastreamento em todo o país.</p></div></div></div>
+    </section></Reveal>
+
+    <Reveal><section className="news" id="contato"><Head e="Newsletter" t="Receba lançamentos e reposições"/>
+      {sent?<div className="ok">Cadastro realizado com sucesso. Obrigada!</div>:
+      <form onSubmit={e=>{e.preventDefault();setSent(true)}}><input className="in" type="email" required placeholder="Seu melhor e-mail" aria-label="E-mail"/><button className="btn" type="submit">Assinar</button></form>}</section></Reveal>
+  </div>
+
+  <footer><div className="wrap"><div className="fg">
+    <div><div className="brand">MAISON SOMBRIA<small>IMPORTADOS</small></div><p style={{marginTop:'1rem'}}>Loja de colecionáveis importados com curadoria, segurança e atendimento próximo.</p></div>
+    <div><h4>Loja</h4><ul><li>Bonecas</li><li>Acessórios</li><li>Papelaria</li><li>Playsets</li></ul></div>
+    <div><h4>Ajuda</h4><ul><li>Prazos de entrega</li><li>Trocas e devoluções</li><li>Perguntas frequentes</li></ul></div>
+    <div><h4>Contato</h4><ul><li>contato@maisonsombria.com.br</li><li>Segunda a sexta, 9h às 18h</li></ul></div></div>
+    <div className="legal">Loja independente de produtos importados, sem vínculo oficial com os fabricantes ou titulares das marcas citadas. Marcas e personagens pertencem aos respectivos proprietários. © 2026 Maison Sombria.</div></div></footer>
+
+  <div className={'veil '+(open?'open':'')} onClick={()=>setOpen(false)}/>
+  <aside className={'drawer '+(open?'open':'')} aria-label="Sacola de compras">
+    <div className="dh"><h3>Sua sacola</h3><button onClick={()=>setOpen(false)} aria-label="Fechar">×</button></div>
+    <div className="items">{!cart.length&&<p>Sua sacola está vazia.</p>}
+      {cart.map(x=><div className="it" key={x.k}><div>{x.n}<br/><button onClick={()=>rm(x.k)}>Remover</button></div><div>{brl(x.p)}</div></div>)}</div>
+    <div className="tot"><span>Total</span><span>{brl(total)}</span></div>
+    <button className="btn" disabled={!cart.length}>Finalizar compra</button>
+  </aside></>);}
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+</body>
+</html>
